@@ -1,0 +1,11 @@
+t/*
+!t/.keep
+audio/*
+!audio/.keep
+long/index.html
+long/compositions/
+long/.hyperframes/
+node_modules/
+*.pyc
+*.mp4
+finished/*.mp3
