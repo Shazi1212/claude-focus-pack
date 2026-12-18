@@ -4,7 +4,7 @@ A 25-minute focus timer with a 5-minute break, played by a marble machine. Every
 
 ## Just use it
 
-- **Watch it:** the full timer is on YouTube (link in the post).
+- **Watch it:** the full timer is on YouTube: https://youtu.be/6AvU0lkG4_s
 - **Listen to it:** [focus-timer-25-5.mp3](https://github.com/Shazi1212/claude-focus-pack/releases/download/v1/focus-timer-25-5.mp3) (also in `finished/` inside FOCUS-pack.zip) is the timer as audio only (30 min 43 s, no voice). Put it on your phone or in your headphones and press play when you start. The minutes pass silently; you will hear the bells when the 25 minutes are up and again when the break ends.
 
 ## Make your own
